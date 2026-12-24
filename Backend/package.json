@@ -5,9 +5,9 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init &&  server.js",
-    "dev": "node init && nodemon server.js",
-    "build": "node init && vite build"
+    "start": "server.js",
+    "dev": "nodemon server.js",
+    "build": "vite build"
   },
   "keywords": [],
   "author": "",
